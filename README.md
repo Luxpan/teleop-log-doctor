@@ -2,7 +2,7 @@
 
 > 把机器人遥操作日志（CSV）变成一份能看懂的「体检报告」。
 
-[![CI](https://github.com/<your-name>/teleop-log-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-name>/teleop-log-doctor/actions/workflows/ci.yml)
+[![CI](https://github.com/Luxpan/teleop-log-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/Luxpan/teleop-log-doctor/actions/workflows/ci.yml)
 
 > ⚠️ 状态：v0.1.0 开发中，先跑通 `report` 子命令。
 
