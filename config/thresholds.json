@@ -1,0 +1,21 @@
+{
+  "min_rate_hz": 20.0,
+  "max_gap_s": 0.2,
+  "max_error_mm": 5.0,
+  "max_p95_error_mm": 3.0,
+  "max_out_of_bounds": 0,
+  "workspace_mm": {
+    "x": [
+      -100.0,
+      100.0
+    ],
+    "y": [
+      -100.0,
+      100.0
+    ],
+    "z": [
+      -50.0,
+      50.0
+    ]
+  }
+}
